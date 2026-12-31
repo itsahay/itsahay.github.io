@@ -1,1 +1,714 @@
-https://sites.google.com/view/itsahay/halaman-muka
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akhmad Hafiz Yassin — Entrepreneur &amp; Business Strategist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        neutralBg: '#FAF9F6',
+                        charcoal: '#1F2937',
+                        parefinds: {
+                            green: '#174C3B',
+                            olive: '#788B50',
+                            cream: '#F5F1E6',
+                        },
+                        parefoods: {
+                            red: '#C82333',
+                            amber: '#F59E0B',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(31, 41, 55, 0.05), 0 1px 4px -1px rgba(31, 41, 55, 0.03)',
+                        'soft-hover': '0 12px 28px -4px rgba(31, 41, 55, 0.08), 0 4px 10px -2px rgba(31, 41, 55, 0.04)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #FAF9F6;
+            color: #1F2937;
+            -webkit-font-smoothing: antialiased;
+        }
+        .card-hover {
+            transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-3px);
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF9F6;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D1D5DB;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #9CA3AF;
+        }
+        @keyframes modalIn {
+            from { opacity: 0; transform: translateY(16px) scale(0.98); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .animate-modal-in {
+            animation: modalIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center py-8 px-4 sm:px-6 lg:px-8">
+
+    <main class="w-full max-w-2xl mx-auto space-y-10">
+
+        <!-- 1. HEADER / PROFILE SECTION -->
+        <header class="flex flex-col items-center text-center pt-1">
+            <div class="relative mb-4 group">
+                <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full p-1 bg-white border border-gray-200 shadow-soft transition-transform duration-300 group-hover:scale-105">
+                    <div class="w-full h-full rounded-full bg-parefinds-cream flex items-center justify-center overflow-hidden">
+                        <img src="https://drive.google.com/thumbnail?id=1SMqeSoO-zC-rVYiE8gteJVESI46jnRcd&sz=w500" alt="Akhmad Hafiz Yassin" class="w-full h-full object-cover object-[50%_15%]">
+                    </div>
+                </div>
+                <span class="absolute bottom-1.5 right-1.5 w-3.5 h-3.5 bg-emerald-500 border-2 border-white rounded-full shadow-sm" title="Available for collaboration"></span>
+            </div>
+
+            <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-charcoal mb-2">
+                Akhmad Hafiz Yassin
+            </h1>
+
+            <p class="text-sm sm:text-base font-medium text-gray-700 max-w-lg leading-relaxed mb-1.5">
+                Entrepreneur | Business Strategist
+            </p>
+            <p class="text-xs sm:text-sm text-gray-500 mb-5">
+                Welcome to my personal hub. Let's collaborate
+            </p>
+
+            <nav class="flex flex-wrap justify-center gap-2 sm:gap-2.5" aria-label="Quick navigation">
+                <a href="#media" class="px-4 py-1.5 text-xs sm:text-sm font-medium text-charcoal bg-white border border-gray-200 rounded-full shadow-sm hover:border-gray-300 hover:bg-gray-50 transition-all">
+                    Media
+                </a>
+                <a href="#karya" class="px-4 py-1.5 text-xs sm:text-sm font-medium text-charcoal bg-white border border-gray-200 rounded-full shadow-sm hover:border-gray-300 hover:bg-gray-50 transition-all">
+                    Baca Disini
+                </a>
+                <a href="https://akhmadhafizyassin.wordpress.com/ikhtisar/" target="_blank" rel="noopener noreferrer" class="px-4 py-1.5 text-xs sm:text-sm font-medium text-charcoal bg-white border border-gray-200 rounded-full shadow-sm hover:border-gray-300 hover:bg-gray-50 transition-all">
+                    Tentang Saya
+                </a>
+                <a href="#kontak" class="px-4 py-1.5 text-xs sm:text-sm font-medium text-white bg-charcoal border border-charcoal rounded-full shadow-sm hover:bg-gray-800 transition-all">
+                    Kontak
+                </a>
+            </nav>
+        </header>
+
+        <!-- 2. DIGITAL MEDIA & VENTURES -->
+        <section id="media" class="space-y-4">
+            <div class="flex items-center justify-between px-1">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-gray-500">
+                    Digital Media &amp; Ventures
+                </h2>
+                <span class="text-xs font-medium text-gray-400">Pare, Kediri</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <!-- Parefinds -> Instagram @parefinds.id -->
+                <a href="https://www.instagram.com/parefinds.id?knvt=MTh1N2k1M2thNGZvYQ==" target="_blank" rel="noopener noreferrer" class="card-hover group relative flex flex-col justify-between p-5 rounded-2xl bg-parefinds-cream border border-parefinds-green/15 shadow-soft hover:shadow-soft-hover overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-parefinds-green to-parefinds-olive"></div>
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-11 h-11 rounded-xl bg-parefinds-green flex items-center justify-center shadow-sm overflow-hidden">
+                                <img src="https://drive.google.com/thumbnail?id=1fK8nDvwmnxIup8dZxkmRX-_als7eujQQ&sz=w300" alt="Logo Parefinds" class="w-full h-full object-cover">
+                            </div>
+                            <span class="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-semibold bg-parefinds-olive/20 text-parefinds-green">
+                                @parefinds.id
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-bold text-parefinds-green mb-1.5 flex items-center gap-1.5">
+                            Parefinds
+                            <svg class="w-4 h-4 opacity-0 -translate-x-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-x-0 text-parefinds-olive" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                            </svg>
+                        </h3>
+                        <p class="text-xs sm:text-sm text-gray-700 leading-relaxed">
+                            Platform informasi jual beli barang bekas, barang baru, dan properti di Kampung Inggris, Pare.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-parefinds-green/10 flex items-center justify-between text-xs font-semibold text-parefinds-green">
+                        <span>Instagram @parefinds.id</span>
+                        <span class="text-parefinds-olive">&rarr;</span>
+                    </div>
+                </a>
+
+                <!-- Parefoods -> TikTok Parefoods -->
+                <a href="https://www.tiktok.com/@parefoods?_r=1&_t=ZS-9Cgb0massLM" target="_blank" rel="noopener noreferrer" class="card-hover group relative flex flex-col justify-between p-5 rounded-2xl bg-white border border-parefoods-red/20 shadow-soft hover:shadow-soft-hover overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-parefoods-red to-parefoods-amber"></div>
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-parefoods-red to-parefoods-amber text-white flex items-center justify-center shadow-sm">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.5h18M5.25 13.5a6.75 6.75 0 0113.5 0M4.5 16.5h15a1.5 1.5 0 01-1.5 1.5H6a1.5 1.5 0 01-1.5-1.5zM12 4.5v2.25" />
+                                </svg>
+                            </div>
+                            <span class="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-semibold bg-amber-50 text-parefoods-red border border-amber-200/70">
+                                TikTok Kuliner
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-bold text-parefoods-red mb-1.5 flex items-center gap-1.5">
+                            Parefoods
+                            <svg class="w-4 h-4 opacity-0 -translate-x-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-x-0 text-parefoods-amber" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                            </svg>
+                        </h3>
+                        <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                            Media informasi kuliner &amp; ragam makanan di Pare.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between text-xs font-semibold text-parefoods-red">
+                        <span>TikTok Parefoods</span>
+                        <span class="text-parefoods-amber">&rarr;</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- 3. BACA DISINI -->
+        <section id="karya" class="space-y-4">
+            <div class="flex items-center justify-between px-1">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-gray-500">
+                    Baca Disini
+                </h2>
+                <span class="text-xs font-medium text-gray-400">Tulisan &amp; Publikasi</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <a href="https://akhmadhafizyassin.wordpress.com/2023/08/07/subsidi-asrama-mahasiswa/" target="_blank" rel="noopener noreferrer" class="card-hover bg-white border border-gray-200/80 rounded-2xl p-5 shadow-soft hover:shadow-soft-hover flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-md">
+                                Opini
+                            </span>
+                            <svg class="w-4 h-4 text-gray-300 group-hover:text-charcoal transition-colors" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                            </svg>
+                        </div>
+                        <h3 class="text-base font-bold text-charcoal group-hover:text-amber-700 transition-colors mb-1">
+                            Subsidi Rungkad
+                        </h3>
+                        <p class="text-xs sm:text-sm text-gray-500">
+                            Asrama Mahasiswa
+                        </p>
+                    </div>
+                </a>
+
+                <a href="https://akhmadhafizyassin.wordpress.com/2023/08/08/vuca-dan-hmi/" target="_blank" rel="noopener noreferrer" class="card-hover bg-white border border-gray-200/80 rounded-2xl p-5 shadow-soft hover:shadow-soft-hover flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-[11px] font-semibold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-md">
+                                Gagasan
+                            </span>
+                            <svg class="w-4 h-4 text-gray-300 group-hover:text-charcoal transition-colors" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                            </svg>
+                        </div>
+                        <h3 class="text-base font-bold text-charcoal group-hover:text-emerald-700 transition-colors mb-1">
+                            VUCA dan HMI
+                        </h3>
+                        <p class="text-xs sm:text-sm text-gray-500">
+                            Menatap Era Baru
+                        </p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- 4. TENTANG SAYA -->
+        <section id="tentang" class="space-y-4">
+            <div class="flex items-center justify-between px-1">
+                <a href="https://akhmadhafizyassin.wordpress.com/ikhtisar/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold uppercase tracking-widest text-gray-500 hover:text-charcoal transition-colors inline-flex items-center gap-1">
+                    Tentang Saya
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                    </svg>
+                </a>
+                <a href="https://akhmadhafizyassin.wordpress.com/ikhtisar/" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-gray-400 hover:text-charcoal transition-colors">
+                    Portofolio &amp; Pengalaman &rarr;
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <!-- Achievement (Modal Interaktif) -->
+                <button type="button" onclick="openModal('achievementModal')" class="card-hover bg-white border border-gray-200/80 rounded-2xl p-5 shadow-soft hover:shadow-soft-hover flex flex-col items-center text-center group cursor-pointer w-full">
+                    <div class="w-10 h-10 rounded-full bg-amber-50 text-amber-600 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 013 3h-15a3 3 0 013-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 01-.982-3.172M9.497 14.25a7.454 7.454 0 00.981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 007.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M7.73 9.728a6.726 6.726 0 002.748 1.35m8.272-6.842V4.5c0 2.108-.966 3.99-2.48 5.228m2.48-5.492a46.32 46.32 0 012.916.52 6.003 6.003 0 01-5.395 4.972m0 0a6.726 6.726 0 01-2.749 1.35m0 0a6.772 6.772 0 01-3.044 0" />
+                        </svg>
+                    </div>
+                    <h3 class="text-sm font-bold text-charcoal mb-1 group-hover:text-amber-700 transition-colors">Achievement</h3>
+                    <p class="text-xs text-gray-500">Grand Champion, Best Paper &amp; National Awardee</p>
+                </button>
+
+                <!-- Organizational Activities (Modal Interaktif) -->
+                <button type="button" onclick="openModal('orgModal')" class="card-hover bg-white border border-gray-200/80 rounded-2xl p-5 shadow-soft hover:shadow-soft-hover flex flex-col items-center text-center group cursor-pointer w-full">
+                    <div class="w-10 h-10 rounded-full bg-emerald-50 text-emerald-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-sm font-bold text-charcoal mb-1 group-hover:text-emerald-700 transition-colors">Organizational Activities</h3>
+                    <p class="text-xs text-gray-500">Leadership, Management &amp; Organization</p>
+                </button>
+
+                <!-- Committee Experience (Modal Interaktif) -->
+                <button type="button" onclick="openModal('committeeModal')" class="card-hover bg-white border border-gray-200/80 rounded-2xl p-5 shadow-soft hover:shadow-soft-hover flex flex-col items-center text-center group cursor-pointer w-full">
+                    <div class="w-10 h-10 rounded-full bg-slate-100 text-slate-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+                        </svg>
+                    </div>
+                    <h3 class="text-sm font-bold text-charcoal mb-1 group-hover:text-slate-900 transition-colors">Committee Experience</h3>
+                    <p class="text-xs text-gray-500">Event Execution, Projects &amp; Campaigns</p>
+                </button>
+            </div>
+        </section>
+
+        <!-- 5. SOCIAL LINKS FOOTER -->
+        <footer id="kontak" class="pt-6 pb-4 border-t border-gray-200/80 flex flex-col items-center gap-4">
+            <div class="flex items-center justify-center gap-3">
+                <a href="https://www.instagram.com/hi.ahay?dmpr=djIwcDJtZDZjYTVn" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-full bg-white border border-gray-200 text-charcoal flex items-center justify-center shadow-sm hover:bg-gradient-to-tr hover:from-amber-500 hover:via-pink-500 hover:to-purple-600 hover:text-white hover:border-transparent transition-all duration-200">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                    </svg>
+                </a>
+                <a href="mailto:akhmadhafizyassin@gmail.com" aria-label="Email" class="w-10 h-10 rounded-full bg-white border border-gray-200 text-charcoal flex items-center justify-center shadow-sm hover:bg-charcoal hover:text-white hover:border-charcoal transition-all duration-200">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                    </svg>
+                </a>
+            </div>
+            <p class="text-xs text-gray-500 text-center">
+                &copy; 2026 Akhmad Hafiz Yassin 
+            </p>
+        </footer>
+    </main>
+
+    <!-- MODAL 1: ACHIEVEMENT -->
+    <div id="achievementModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/50 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="achievementModalTitle" onclick="handleBackdropClick(event, 'achievementModal')">
+        <div class="animate-modal-in bg-neutralBg w-full max-w-lg max-h-[85vh] rounded-3xl shadow-2xl border border-gray-200/80 flex flex-col overflow-hidden">
+            
+            <div class="flex items-center justify-between px-5 py-4 bg-white border-b border-gray-200/70">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-full bg-amber-50 text-amber-600 flex items-center justify-center">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 013 3h-15a3 3 0 013-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 01-.982-3.172M9.497 14.25a7.454 7.454 0 00.981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 007.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M7.73 9.728a6.726 6.726 0 002.748 1.35m8.272-6.842V4.5c0 2.108-.966 3.99-2.48 5.228m2.48-5.492a46.32 46.32 0 012.916.52 6.003 6.003 0 01-5.395 4.972m0 0a6.726 6.726 0 01-2.749 1.35m0 0a6.772 6.772 0 01-3.044 0" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 id="achievementModalTitle" class="text-base font-bold text-charcoal leading-tight">Achievement</h3>
+                        <p class="text-[11px] text-gray-500">Selected Honors, Awards &amp; Competitions</p>
+                    </div>
+                </div>
+                <button type="button" onclick="closeModal('achievementModal')" aria-label="Close" class="w-8 h-8 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-600 flex items-center justify-center transition-colors">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="p-5 overflow-y-auto space-y-3">
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-amber-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 mb-2">
+                        2020 &bull; Awardee
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Awardee</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Entrepreneurial Student Program, Brawijaya University</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-amber-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 mb-2">
+                        2019 &bull; Business Paper
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Best of Business Paper</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Business Plan Competition &ldquo;Kelas Kepenulisan&rdquo; at Brawijaya University</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-amber-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-sky-50 text-sky-700 mb-2">
+                        2019 &bull; Honor
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Outstanding Student Achievement</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">The Most Inspiring Student at Global Islamic Boarding School</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-amber-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 mb-2">
+                        2018 &bull; Competition
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">First Runner Up</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Economic and Innovative Competition at BINUS University</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-amber-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 mb-2">
+                        2018 &bull; Competition
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">First Runner Up</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Business Challanges Economic Competition (KOMPEeK 20) at University of Indonesia</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-amber-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 mb-2">
+                        2017 &bull; Champion
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Grand Champion</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Indonesian Islamic Business Plan Competition at PENS University</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-amber-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 mb-2">
+                        2017 &bull; Champion
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Grand Champion</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Choir Competition at Regency Barito Kuala</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-amber-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-700 mb-2">
+                        2017 &bull; Sports
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Finalist Archery</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Archery at POPDA Kalimantan Selatan</p>
+                </div>
+            </div>
+
+            <div class="px-5 py-3.5 bg-white border-t border-gray-200/70 flex justify-center">
+                <button type="button" onclick="closeModal('achievementModal')" class="w-full py-2 rounded-full bg-charcoal text-white text-xs sm:text-sm font-semibold hover:bg-gray-800 transition-colors">
+                    &larr; Back to Home
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: ORGANIZATIONAL ACTIVITIES -->
+    <div id="orgModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/50 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="orgModalTitle" onclick="handleBackdropClick(event, 'orgModal')">
+        <div class="animate-modal-in bg-neutralBg w-full max-w-lg max-h-[85vh] rounded-3xl shadow-2xl border border-gray-200/80 flex flex-col overflow-hidden">
+            
+            <div class="flex items-center justify-between px-5 py-4 bg-white border-b border-gray-200/70">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-full bg-emerald-50 text-emerald-700 flex items-center justify-center">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 id="orgModalTitle" class="text-base font-bold text-charcoal leading-tight">Organizational Activities</h3>
+                        <p class="text-[11px] text-gray-500">Leadership, Organization &amp; Cadre Development</p>
+                    </div>
+                </div>
+                <button type="button" onclick="closeModal('orgModal')" aria-label="Close" class="w-8 h-8 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-600 flex items-center justify-center transition-colors">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="p-5 overflow-y-auto space-y-3">
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-emerald-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-sky-50 text-sky-700 mb-2">
+                        2022 &bull; Training
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Intermediate Training</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">LK 2 — Islamic Students' Association (HMI) Commissariat Coordinator, Brawijaya University</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-emerald-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 mb-2">
+                        2021 &bull; Leadership
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Chief Coordinator</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">South Kalimantan Student Alliance in Malang (Aliansi Mahasiswa Kalimantan Selatan Malang)</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-emerald-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 mb-2">
+                        2021 &bull; Leadership
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Vice Chairman</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Banjarmasin Student Communication Forum in Malang (FKMB)</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-emerald-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 mb-2">
+                        2021 &bull; Leadership
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Head of Department</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Internal Organizational Development — Student Representative Council (DPM), FEB UB</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-emerald-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 mb-2">
+                        2021 &bull; Organization
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Staff</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Higher Education &amp; Youth Division — HMI Economics Commissariat, Brawijaya University</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-emerald-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 mb-2">
+                        2020 &bull; Organization
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Staff</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Public Relations — Banjarmasin Student Communication Forum in Malang (FKMB)</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-emerald-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 mb-2">
+                        2019 &bull; Leadership
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Student Body President</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Banjarmasin Student Association in Malang</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-emerald-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 mb-2">
+                        2019 &bull; Organization
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Staff</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Economics and Business Student Study Circle (LSME)</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-emerald-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-sky-50 text-sky-700 mb-2">
+                        2019 &bull; Training
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Basic Training</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">LK 1 — HMI Economics and Business Commissariat, Brawijaya University</p>
+                </div>
+            </div>
+
+            <div class="px-5 py-3.5 bg-white border-t border-gray-200/70 flex justify-center">
+                <button type="button" onclick="closeModal('orgModal')" class="w-full py-2 rounded-full bg-charcoal text-white text-xs sm:text-sm font-semibold hover:bg-gray-800 transition-colors">
+                    &larr; Back to Home
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 3: COMMITTEE EXPERIENCE & KEY PROJECTS -->
+    <div id="committeeModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/50 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="committeeModalTitle" onclick="handleBackdropClick(event, 'committeeModal')">
+        <div class="animate-modal-in bg-neutralBg w-full max-w-lg max-h-[85vh] rounded-3xl shadow-2xl border border-gray-200/80 flex flex-col overflow-hidden">
+            
+            <div class="flex items-center justify-between px-5 py-4 bg-white border-b border-gray-200/70">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-full bg-slate-100 text-slate-700 flex items-center justify-center">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 id="committeeModalTitle" class="text-base font-bold text-charcoal leading-tight">Committee Experience</h3>
+                        <p class="text-[11px] text-gray-500">Event Execution, Projects &amp; Campaign Leadership</p>
+                    </div>
+                </div>
+                <button type="button" onclick="closeModal('committeeModal')" aria-label="Close" class="w-8 h-8 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-600 flex items-center justify-center transition-colors">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="p-5 overflow-y-auto space-y-3">
+                <!-- 2026 - Kresna Planet English 118 Farewell -->
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-emerald-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 mb-2">
+                        2026 &bull; Event Project
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Project Officer / Event Chairman</h4>
+                    <p class="text-xs text-gray-600 mt-0.5 leading-relaxed">
+                        Farewell Event &mdash; <strong>Planet English 118</strong>, Kresna English Language Institute, Kampung Inggris, Pare (<strong>&plusmn;100 Participants</strong>). Led end-to-end execution, produced a special awareness video addressing the Indonesian haze crisis (Kalimantan, Sumatra, and Papua), and initiated a symbolic tree-planting action as constructive critique and participation in Kresna&rsquo;s development.
+                    </p>
+                </div>
+
+                <!-- 2022 - BEM & DPM Coalition Strategy -->
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-amber-200 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 mb-2">
+                        2022 &bull; Campaign Project
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Campaign Team Leader &amp; Chief Strategist</h4>
+                    <p class="text-xs text-gray-600 mt-0.5 leading-relaxed">
+                        Directed end-to-end winning strategy and coordinated the 4-member <em>Ruang Sinergis</em> DPM coalition for 
+                        <a href="https://www.instagram.com/p/CYWxdn5POYC/?img_index=2&gwpx=MTM5c2EwcDk1ZDJ0Yw==" target="_blank" rel="noopener noreferrer" class="font-bold text-charcoal underline decoration-amber-400 underline-offset-2 hover:text-amber-700 inline-flex items-center gap-0.5 transition-colors">
+                            Billy Chandra Wijaya &amp; Fribieu Kezia Victoria
+                            <svg class="w-3 h-3 text-amber-600 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                            </svg>
+                        </a> &mdash; BEM FEB UB 2022 (<strong>1,280 Votes</strong>).
+                    </p>
+
+                    <!-- Sub-Grid DPM Coalition Members (2x2 with Instagram Links) -->
+                    <div class="mt-3 pt-3 border-t border-gray-100">
+                        <p class="text-[10px] font-bold uppercase tracking-wider text-gray-400 mb-2">
+                            DPM Coalition Members Managed
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <a href="https://www.instagram.com/p/CYWxaBmvs1A/?img_index=2&jplx=MWdwMTAwOWtwdWE4bg==" target="_blank" rel="noopener noreferrer" class="group block bg-neutralBg border border-gray-200/60 hover:border-amber-300 hover:bg-amber-50/40 rounded-xl p-2.5 transition-all">
+                                <div class="flex items-start justify-between gap-1">
+                                    <p class="text-[10px] font-medium text-gray-500">DPM &bull; Accounting District</p>
+                                    <svg class="w-3 h-3 text-gray-300 group-hover:text-amber-600 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                                    </svg>
+                                </div>
+                                <p class="text-xs font-bold text-charcoal group-hover:text-amber-700 transition-colors mt-0.5">Shahab Rahmadianto</p>
+                                <p class="text-[11px] font-semibold text-amber-700 mt-0.5">294 Votes</p>
+                            </a>
+
+                            <a href="https://www.instagram.com/p/CYWxaBmvs1A/?img_index=3&cnvx=MWdwMTAwOWtwdWE4bg==" target="_blank" rel="noopener noreferrer" class="group block bg-neutralBg border border-gray-200/60 hover:border-amber-300 hover:bg-amber-50/40 rounded-xl p-2.5 transition-all">
+                                <div class="flex items-start justify-between gap-1">
+                                    <p class="text-[10px] font-medium text-gray-500">DPM &bull; Management District</p>
+                                    <svg class="w-3 h-3 text-gray-300 group-hover:text-amber-600 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                                    </svg>
+                                </div>
+                                <p class="text-xs font-bold text-charcoal group-hover:text-amber-700 transition-colors mt-0.5">Ferry Dwi A</p>
+                                <p class="text-[11px] font-semibold text-amber-700 mt-0.5">281 Votes</p>
+                            </a>
+
+                            <a href="https://www.instagram.com/p/CYWxaBmvs1A/?img_index=4&fqnt=MWdwMTAwOWtwdWE4bg==" target="_blank" rel="noopener noreferrer" class="group block bg-neutralBg border border-gray-200/60 hover:border-amber-300 hover:bg-amber-50/40 rounded-xl p-2.5 transition-all">
+                                <div class="flex items-start justify-between gap-1">
+                                    <p class="text-[10px] font-medium text-gray-500">DPM &bull; Economics District</p>
+                                    <svg class="w-3 h-3 text-gray-300 group-hover:text-amber-600 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                                    </svg>
+                                </div>
+                                <p class="text-xs font-bold text-charcoal group-hover:text-amber-700 transition-colors mt-0.5">Bayu Setya W</p>
+                                <p class="text-[11px] font-semibold text-amber-700 mt-0.5">306 Votes</p>
+                            </a>
+
+                            <a href="https://www.instagram.com/p/CYxfEnxvFDA/?img_index=2&avpt=MWVzNDkxYzNhZTJ2NA==" target="_blank" rel="noopener noreferrer" class="group block bg-neutralBg border border-gray-200/60 hover:border-emerald-300 hover:bg-emerald-50/40 rounded-xl p-2.5 transition-all">
+                                <div class="flex items-start justify-between gap-1">
+                                    <p class="text-[10px] font-medium text-gray-500">DPM &bull; Independent District</p>
+                                    <svg class="w-3 h-3 text-gray-300 group-hover:text-emerald-600 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                                    </svg>
+                                </div>
+                                <p class="text-xs font-bold text-charcoal group-hover:text-emerald-700 transition-colors mt-0.5">M Ashari Musyaffa</p>
+                                <p class="text-[11px] font-semibold text-emerald-700 mt-0.5">Acclamation</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2021 - Aldo Haris Ananta (Clickable Instagram Link) -->
+                <a href="https://www.instagram.com/p/CJfvrIOFAVf/?img_index=5&dmpr=Z2cyZTBvbzVlNjMw" target="_blank" rel="noopener noreferrer" class="group block bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-amber-300 hover:bg-amber-50/20 transition-all">
+                    <div class="flex items-start justify-between gap-2">
+                        <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 mb-2">
+                            2021 &bull; Campaign Project
+                        </span>
+                        <svg class="w-3.5 h-3.5 text-gray-300 group-hover:text-amber-600 transition-colors flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                        </svg>
+                    </div>
+                    <h4 class="text-sm font-bold text-charcoal group-hover:text-amber-700 transition-colors">Campaign Team Leader</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Led winning campaign for <strong>Aldo Haris Ananta</strong> &mdash; DPM FEB UB, Management District (<strong>413 Votes</strong>)</p>
+                </a>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-slate-300 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 mb-2">
+                        2021 &bull; Committee
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Vice Executive Director</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Basic Training — HMI FEB UB</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-slate-300 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 mb-2">
+                        2020 &bull; Event Project
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Public Relations</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Banjarmasin Campus Expo — Attended by 1,000+ Participants</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-slate-300 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 mb-2">
+                        2020 &bull; Committee
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Staff</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Supervisor — Management Days</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-slate-300 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 mb-2">
+                        2020 &bull; Committee
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Staff</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Buddy — PKK-MABA FEB UB</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-slate-300 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 mb-2">
+                        2019 &bull; Committee
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Staff</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Public Relations — KATULISTIWA 12</p>
+                </div>
+
+                <div class="bg-white border border-gray-200/80 rounded-2xl p-4 shadow-sm hover:border-slate-300 transition-colors">
+                    <span class="inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 mb-2">
+                        2018 &bull; Committee
+                    </span>
+                    <h4 class="text-sm font-bold text-charcoal">Head of Division</h4>
+                    <p class="text-xs text-gray-600 mt-0.5">Bazaar and Entrepreneurship — GIBS Festival</p>
+                </div>
+            </div>
+
+            <div class="px-5 py-3.5 bg-white border-t border-gray-200/70 flex justify-center">
+                <button type="button" onclick="closeModal('committeeModal')" class="w-full py-2 rounded-full bg-charcoal text-white text-xs sm:text-sm font-semibold hover:bg-gray-800 transition-colors">
+                    &larr; Back to Home
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        function handleBackdropClick(event, modalId) {
+            if (event.target.id === modalId) {
+                closeModal(modalId);
+            }
+        }
+
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') {
+                closeModal('achievementModal');
+                closeModal('orgModal');
+                closeModal('committeeModal');
+            }
+        });
+    </script>
+</body>
+</html>
